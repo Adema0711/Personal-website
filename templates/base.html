@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="{{ c.lang }}">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{{ p.title }} · {{ c.name }}</title>
+  <meta name="description" content="{{ p.description }}">
+  <meta name="author" content="{{ c.name }}">
+  <meta name="color-scheme" content="light dark">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="{{ p.title }} · {{ c.name }}">
+  <meta property="og:description" content="{{ p.description }}">
+  <meta property="og:locale" content="{{ og_locale }}">
+  <link rel="canonical" href="{{ site.site_url }}/{{ c.lang }}/{{ page }}.html">
+  <meta property="og:url" content="{{ site.site_url }}/{{ c.lang }}/{{ page }}.html">
+{% for l in site.languages %}  <link rel="alternate" hreflang="{{ l.code }}" href="{{ site.site_url }}/{{ l.code }}/{{ page }}.html">
+{% endfor %}  <link rel="alternate" hreflang="x-default" href="{{ site.site_url }}/">
+  <link rel="icon" href="../static/img/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../static/css/style.css">
+  <script src="../static/js/head.js"></script>
+  <script src="../static/js/main.js" defer></script>
+</head>
+<body class="page-{{ page }}">
+  <a class="skip-link" href="#main">{{ c.ui.skip }}</a>
+
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="brand" href="index.html"{% if page == 'index' %} aria-current="page"{% endif %}>
+        <span class="brand-mark" aria-hidden="true">Ә</span>
+        <span class="brand-name">{{ c.name }}</span>
+      </a>
+
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">
+        <span class="nav-toggle-bars" aria-hidden="true"></span>
+        <span class="nav-toggle-label">{{ c.ui.menu }}</span>
+      </button>
+
+      <div class="header-menu" id="site-nav">
+        <nav aria-label="{{ c.ui.navLabel }}">
+          <ul class="nav-list">
+{% for key in site.pages %}            <li><a href="{{ key }}.html"{% if key == page %} aria-current="page"{% endif %}>{{ c.nav[key] }}</a></li>
+{% endfor %}          </ul>
+        </nav>
+
+        <div class="lang-switch" role="group" aria-label="{{ c.ui.langLabel }}">
+{% for l in site.languages %}          <a href="../{{ l.code }}/{{ page }}.html" hreflang="{{ l.code }}" lang="{{ l.code }}" data-lang="{{ l.code }}" title="{{ l.name }}"{% if l.code == c.lang %} aria-current="true"{% endif %}><span aria-hidden="true">{{ l.short }}</span><span class="visually-hidden">{{ l.name }}</span></a>
+{% endfor %}        </div>
+      </div>
+    </div>
+    <div class="keys" aria-hidden="true"></div>
+  </header>
+
+  <main id="main" class="wrap" tabindex="-1">
+{% if page != 'index' %}    <a class="back-link" href="index.html"><span aria-hidden="true">←</span> {{ c.ui.back }}</a>
+{% endif %}{% block content %}{% endblock %}
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-inner">
+      <p>© {{ site.year }} {{ c.name }}</p>
+      <p><a href="contact.html#privacy">{{ c.ui.privacyLink }}</a></p>
+    </div>
+  </footer>
+</body>
+</html>

@@ -1,0 +1,22 @@
+{% extends "base.html" %}
+{% block content %}
+    <h1 class="page-title reveal">{{ p.h1 }}</h1>
+
+    <ol class="timeline">
+{% for s in p.schools %}      <li class="reveal">
+        <h2 class="h3">{{ s.name }}</h2>
+        <p class="meta">{{ s.meta }}</p>
+      </li>
+{% endfor %}    </ol>
+
+    <section aria-labelledby="courses-title">
+      <h2 id="courses-title" class="reveal">{{ p.coursesHeading }}</h2>
+      <p class="lead reveal">{{ p.coursesIntro }}</p>
+{% for y in p.years %}      <section class="year reveal" aria-labelledby="year-{{ loop.index }}">
+        <h3 id="year-{{ loop.index }}">{{ y.title }} <span class="badge badge-{{ y.status }}">{{ c.ui[y.status] }}</span></h3>
+        <ul class="courses">
+{% for course in y.courses %}          <li><strong>{{ course.name }}</strong><span>{{ course.desc }}</span></li>
+{% endfor %}        </ul>
+      </section>
+{% endfor %}    </section>
+{% endblock %}

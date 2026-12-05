@@ -1,0 +1,25 @@
+{% extends "base.html" %}
+{% from "_macros.html" import ext %}
+{% block content %}
+    <h1 class="page-title reveal">{{ p.h1 }}</h1>
+    <p class="lead reveal">{{ p.intro }}</p>
+
+    <ul class="cards">
+{% for item in p["items"] %}      <li class="card reveal">
+        <h2 class="h3">{{ item.name }}</h2>
+        <p>{{ item.desc }}</p>
+        <ul class="tags">
+{% for t in item.tags %}          <li>{{ t }}</li>
+{% endfor %}        </ul>
+      </li>
+{% endfor %}    </ul>
+
+    <p class="reveal">{{ ext(site.links.github, p.githubCta, c, 'btn btn-primary') }}</p>
+
+    <section class="reveal" aria-labelledby="achievements-title">
+      <h2 id="achievements-title">{{ p.achievementsHeading }}</h2>
+      <ul class="achievements">
+{% for a in p.achievements %}        <li>{{ a }}</li>
+{% endfor %}      </ul>
+    </section>
+{% endblock %}

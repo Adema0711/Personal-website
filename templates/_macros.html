@@ -1,0 +1,3 @@
+{% macro ext(url, text, c, cls='') -%}
+<a href="{{ url }}" target="_blank" rel="noopener noreferrer"{% if cls %} class="{{ cls }}"{% endif %}>{{ text }}<span class="ext-icon" aria-hidden="true">↗</span><span class="visually-hidden"> {{ c.ui.newTab }}</span></a>
+{%- endmacro %}

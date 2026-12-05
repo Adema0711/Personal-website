@@ -1,0 +1,32 @@
+{% extends "base.html" %}
+{% block content %}
+    <section class="hero reveal" aria-labelledby="hero-title">
+      <picture class="hero-photo">
+        <source srcset="../{{ site.photo.webp }}" type="image/webp">
+        <img src="../{{ site.photo.jpg }}" width="{{ site.photo.width }}" height="{{ site.photo.height }}" alt="{{ c.ui.photoAlt }}">
+      </picture>
+      <div class="hero-text">
+        <h1 id="hero-title">{{ p.greeting }}</h1>
+        <p class="tagline">{{ p.tagline }}</p>
+{% for para in p.intro %}        <p>{{ para }}</p>
+{% endfor %}        <p class="actions">
+          <a class="btn btn-primary" href="projects.html">{{ p.ctaProjects }}</a>
+          <a class="btn" href="contact.html">{{ p.ctaContact }}</a>
+        </p>
+      </div>
+    </section>
+
+    <section class="reveal" aria-labelledby="facts-title">
+      <h2 id="facts-title">{{ p.factsHeading }}</h2>
+      <dl class="facts">
+{% for f in p.facts %}        <div><dt>{{ f.k }}</dt><dd>{{ f.v }}</dd></div>
+{% endfor %}      </dl>
+    </section>
+
+    <section class="reveal" aria-labelledby="explore-title">
+      <h2 id="explore-title">{{ p.exploreHeading }}</h2>
+      <ul class="explore">
+{% for e in p.explore %}        <li><a href="{{ e.page }}.html"><span class="explore-name">{{ c.nav[e.page] }}</span><span class="explore-text">{{ e.text }}</span></a></li>
+{% endfor %}      </ul>
+    </section>
+{% endblock %}

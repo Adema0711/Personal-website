@@ -1,0 +1,20 @@
+{% extends "base.html" %}
+{% from "_macros.html" import ext %}
+{% block content %}
+    <h1 class="page-title reveal">{{ p.h1 }}</h1>
+    <p class="lead reveal">{{ p.intro }}</p>
+
+    <ul class="contact-list reveal">
+{% for l in p.links %}      <li>
+        {{ ext(site.links[l.key], l.label, c, 'contact-link') }}
+        <span class="contact-note">{{ l.note }}</span>
+      </li>
+{% endfor %}    </ul>
+
+    <section id="privacy" class="privacy reveal" aria-labelledby="privacy-title">
+      <h2 id="privacy-title">{{ p.privacyHeading }}</h2>
+      <ul>
+{% for line in p.privacy %}        <li>{{ line }}</li>
+{% endfor %}      </ul>
+    </section>
+{% endblock %}

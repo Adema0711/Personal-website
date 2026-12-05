@@ -1,0 +1,29 @@
+{% extends "base.html" %}
+{% from "_macros.html" import ext %}
+{% block content %}
+    <h1 class="page-title reveal">{{ p.h1 }}</h1>
+
+    <section aria-labelledby="hobbies-title">
+      <h2 id="hobbies-title" class="reveal">{{ p.hobbiesHeading }}</h2>
+      <ul class="cards cards-3">
+{% for h in p.hobbies %}        <li class="card reveal">
+          <h3>{{ h.name }}</h3>
+          <p>{{ h.desc }}</p>
+{% if h.link is defined %}          <p>{{ ext(site.links[h.link], h.linkText, c) }}</p>
+{% endif %}        </li>
+{% endfor %}      </ul>
+    </section>
+
+    <section class="reveal" aria-labelledby="extra-title">
+      <h2 id="extra-title">{{ p.extraHeading }}</h2>
+      <ul class="achievements">
+{% for e in p.extra %}        <li>{{ e }}</li>
+{% endfor %}      </ul>
+    </section>
+
+    <section class="plans reveal" aria-labelledby="plans-title">
+      <h2 id="plans-title">{{ p.plansHeading }}</h2>
+      <p class="plans-goal">{{ p.plans[0] }}</p>
+{% for para in p.plans[1:] %}      <p>{{ para }}</p>
+{% endfor %}    </section>
+{% endblock %}
