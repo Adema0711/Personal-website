@@ -1,0 +1,26 @@
+%% Sequence diagram: a visitor opens the site and switches language
+sequenceDiagram
+    actor V as Visitor
+    participant B as Browser
+    participant LS as localStorage
+    participant S as InfinityFree server (HTTPS)
+
+    V->>B: Open https://ademi.freedev.app
+    B->>S: GET /
+    S-->>B: index.html + lang-redirect.js
+    B->>LS: read "ademi-lang"
+    alt saved language exists
+        LS-->>B: "ru"
+    else nothing saved
+        LS-->>B: empty
+        B->>B: use browser language, otherwise "kk"
+    end
+    B->>S: GET /ru/index.html
+    S-->>B: Russian home page (html lang="ru")
+    B-->>V: Show Russian home page
+
+    V->>B: Open Education, then press ҚАЗ
+    B->>LS: save "ademi-lang" = "kk" (main.js)
+    B->>S: GET /kk/education.html
+    S-->>B: Kazakh Education page (html lang="kk")
+    B-->>V: Same page, now in Kazakh

@@ -1,0 +1,24 @@
+%% Sitemap of https://ademi.freedev.app
+flowchart TD
+    root["/ (index.html)<br/>language chooser + redirect"]
+    e404["404.html<br/>page not found, links home in 3 languages"]
+
+    root --> kk["/kk/ — Қазақша"]
+    root --> ru["/ru/ — Русский"]
+    root --> en["/en/ — English"]
+
+    subgraph pages["Same 5 pages in every language folder"]
+        home["index.html<br/>Home: photo, intro, key facts"]
+        edu["education.html<br/>KBTU, gymnasium, art school, courses by year"]
+        proj["projects.html<br/>Projects with tools, achievements"]
+        about["about.html<br/>Hobbies, beyond classes, plans"]
+        contact["contact.html<br/>Contact links, privacy statement"]
+        home --> edu
+        home --> proj
+        home --> about
+        home --> contact
+    end
+
+    kk --> home
+    ru --> home
+    en --> home

@@ -1,0 +1,27 @@
+%% Component diagram: how the site is built and served
+flowchart LR
+    subgraph repo["GitHub repository (source)"]
+        content["content/<br/>site.json, kk.json, ru.json, en.json<br/>all texts and links"]
+        templates["templates/<br/>base.html + 5 page templates"]
+        static["static/<br/>style.css, head.js, main.js,<br/>lang-redirect.js, images"]
+        public["public/<br/>index.html, 404.html,<br/>.htaccess, robots.txt"]
+        build["build.py<br/>Python 3 + Jinja2<br/>checks translations, renders pages"]
+    end
+
+    dist["dist/<br/>15 HTML pages + static files<br/>+ sitemap.xml"]
+
+    subgraph host["InfinityFree hosting"]
+        htdocs["htdocs/<br/>static files"]
+        apache["Apache + .htaccess<br/>HTTPS redirect, UTF-8,<br/>security headers, 404"]
+    end
+
+    browser["Visitor's browser<br/>HTML + CSS, JS enhancements,<br/>localStorage: ademi-lang"]
+
+    content --> build
+    templates --> build
+    static --> build
+    public --> build
+    build -->|generates| dist
+    dist -->|upload via File Manager| htdocs
+    htdocs --> apache
+    apache -->|HTTPS| browser
