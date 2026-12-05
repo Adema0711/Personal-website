@@ -1,0 +1,40 @@
+{
+  "site_url": "https://ademi.freedev.app",
+  "default_lang": "kk",
+  "languages": [
+    {
+      "code": "kk",
+      "short": "ҚАЗ",
+      "name": "Қазақша"
+    },
+    {
+      "code": "ru",
+      "short": "РУС",
+      "name": "Русский"
+    },
+    {
+      "code": "en",
+      "short": "ENG",
+      "name": "English"
+    }
+  ],
+  "pages": [
+    "index",
+    "education",
+    "projects",
+    "about",
+    "contact"
+  ],
+  "photo": {
+    "webp": "static/img/ademi.webp",
+    "jpg": "static/img/ademi.jpg",
+    "width": 480,
+    "height": 480
+  },
+  "links": {
+    "github": "https://github.com/Adema0711",
+    "linkedin": "https://www.linkedin.com/in/adema-aman-91577a384/",
+    "spotify": "https://open.spotify.com/user/31ip7vvclnwxie544tqozwufhgwi"
+  },
+  "year": 2026
+}

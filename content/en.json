@@ -1,0 +1,346 @@
+{
+  "lang": "en",
+  "name": "Aman Ademi",
+  "nav": {
+    "index": "Home",
+    "education": "Education",
+    "projects": "Projects",
+    "about": "Life & plans",
+    "contact": "Contact"
+  },
+  "ui": {
+    "skip": "Skip to main content",
+    "menu": "Menu",
+    "navLabel": "Main navigation",
+    "langLabel": "Choose language",
+    "newTab": "(opens in a new tab)",
+    "photoAlt": "Portrait of Aman Ademi, smiling, in a dark zip-up jacket",
+    "privacyLink": "Privacy",
+    "current": "in progress",
+    "done": "completed",
+    "back": "Back to home"
+  },
+  "pages": {
+    "index": {
+      "title": "Home",
+      "description": "Aman Ademi — third-year Information Systems student at KBTU and future data analyst.",
+      "greeting": "Hi, I'm Ademi",
+      "tagline": "Information Systems student at KBTU · future data analyst",
+      "intro": [
+        "I am a third-year student of Information Systems at Kazakh-British Technical University in Almaty.",
+        "I am interested in data: how to collect it, clean it and find answers in it. In my free time I play the piano and read books."
+      ],
+      "factsHeading": "In short",
+      "facts": [
+        {
+          "k": "University",
+          "v": "KBTU, Information Systems"
+        },
+        {
+          "k": "Year",
+          "v": "3rd year, since 2024"
+        },
+        {
+          "k": "Hometown",
+          "v": "Karatau"
+        },
+        {
+          "k": "Goal",
+          "v": "Data analyst"
+        }
+      ],
+      "ctaProjects": "See my projects",
+      "ctaContact": "Get in touch",
+      "exploreHeading": "On this site",
+      "explore": [
+        {
+          "page": "education",
+          "text": "University, school, art school and the courses I have taken."
+        },
+        {
+          "page": "projects",
+          "text": "What I have built, and my achievements."
+        },
+        {
+          "page": "about",
+          "text": "Hobbies, music and where I am heading."
+        },
+        {
+          "page": "contact",
+          "text": "Where to find me, and how this site treats your privacy."
+        }
+      ]
+    },
+    "education": {
+      "title": "Education",
+      "description": "Education of Aman Ademi: KBTU Information Systems, Akhmet Baitursynuly Gymnasium in Karatau, art school, completed courses.",
+      "h1": "Education",
+      "schools": [
+        {
+          "name": "Kazakh-British Technical University (KBTU), Almaty",
+          "meta": "Bachelor's programme · Information Systems · 2024 — present"
+        },
+        {
+          "name": "Akhmet Baitursynuly Gymnasium, Karatau",
+          "meta": "2013 — 2024"
+        },
+        {
+          "name": "Children's Art School",
+          "meta": "2014 — 2022"
+        }
+      ],
+      "coursesHeading": "Courses at KBTU",
+      "coursesIntro": "Subjects I have completed in my first two years, and the ones I am taking now.",
+      "years": [
+        {
+          "title": "1st year · 2024–2025",
+          "status": "done",
+          "courses": [
+            {
+              "name": "Calculus 1",
+              "desc": "Limits, derivatives and their applications."
+            },
+            {
+              "name": "Calculus 2",
+              "desc": "Integrals and series."
+            },
+            {
+              "name": "Linear Algebra",
+              "desc": "Matrices, vector spaces and systems of linear equations."
+            },
+            {
+              "name": "Discrete Structures",
+              "desc": "Logic, sets, combinatorics and graphs."
+            },
+            {
+              "name": "Principles of Programming 1 and 2",
+              "desc": "Variables, conditions and loops, functions and basic data structures."
+            },
+            {
+              "name": "Information and Communication Technologies",
+              "desc": "Basics of digital tools, networks and working with data."
+            },
+            {
+              "name": "Academic English",
+              "desc": "Academic writing, reading and presentations."
+            },
+            {
+              "name": "History of Kazakhstan",
+              "desc": "Key stages of the history of Kazakhstan."
+            },
+            {
+              "name": "Sociology",
+              "desc": "Society, social groups and research methods."
+            }
+          ]
+        },
+        {
+          "title": "2nd year · 2025–2026",
+          "status": "done",
+          "courses": [
+            {
+              "name": "Algorithms and Data Structures",
+              "desc": "Sorting, searching, trees, graphs and algorithm complexity."
+            },
+            {
+              "name": "Object-Oriented Programming",
+              "desc": "Classes, inheritance and polymorphism."
+            },
+            {
+              "name": "Databases",
+              "desc": "The relational model, SQL and database design."
+            },
+            {
+              "name": "Statistics",
+              "desc": "Descriptive statistics, probability and hypothesis testing."
+            },
+            {
+              "name": "Web Development",
+              "desc": "HTML, CSS, JavaScript and building websites."
+            },
+            {
+              "name": "Computer Networks",
+              "desc": "Network models, protocols and IP addressing."
+            },
+            {
+              "name": "Computer Architecture",
+              "desc": "How the processor, memory and input/output work."
+            },
+            {
+              "name": "IT Audit",
+              "desc": "Assessing IT controls, risks and compliance."
+            },
+            {
+              "name": "Kazakh Language",
+              "desc": "Professional Kazakh."
+            },
+            {
+              "name": "Russian Language",
+              "desc": "Professional and academic Russian."
+            },
+            {
+              "name": "Physical Education",
+              "desc": "Regular sport and exercise."
+            }
+          ]
+        },
+        {
+          "title": "3rd year · 2026–2027",
+          "status": "current",
+          "courses": [
+            {
+              "name": "Software Engineering",
+              "desc": "Requirements, design, testing, the software life cycle and AI-assisted development."
+            },
+            {
+              "name": "Data Collection and Preparation",
+              "desc": "Gathering, cleaning and transforming data for analysis."
+            },
+            {
+              "name": "Fundamentals of Cybersecurity",
+              "desc": "Threats, protection and safe practices."
+            },
+            {
+              "name": "Fundamentals of Information Systems",
+              "desc": "Components, types and roles of information systems."
+            },
+            {
+              "name": "Business Fundamentals for Information Systems",
+              "desc": "How organisations use information systems to create value."
+            },
+            {
+              "name": "Academic Reading",
+              "desc": "Reading and analysing academic texts."
+            }
+          ]
+        }
+      ]
+    },
+    "projects": {
+      "title": "Projects",
+      "description": "Projects and achievements of Aman Ademi: mood tracking website, Java university platform, smart campus checker, web data collection.",
+      "h1": "Projects",
+      "intro": "Study and personal projects. The code is on my GitHub.",
+      "items": [
+        {
+          "name": "Smart Campus Checker",
+          "desc": "A Python function that checks whether a classroom can be booked for a chosen time, taking blocks and existing bookings into account. I wrote the implementation and 60 tests.",
+          "tags": [
+            "Python 3",
+            "unittest",
+            "VS Code"
+          ]
+        },
+        {
+          "name": "Mood tracking website",
+          "desc": "A website where you can record your mood, look through its history and see it on a chart.",
+          "tags": [
+            "HTML",
+            "CSS",
+            "JavaScript"
+          ]
+        },
+        {
+          "name": "University platform",
+          "desc": "A Java platform for courses, schedules and grades.",
+          "tags": [
+            "Java",
+            "OOP",
+            "Git"
+          ]
+        },
+        {
+          "name": "Web data collection",
+          "desc": "Collecting data from different websites and turning it into tables, analysis and charts.",
+          "tags": [
+            "Python",
+            "requests",
+            "BeautifulSoup",
+            "pandas"
+          ]
+        },
+        {
+          "name": "Personal website",
+          "desc": "My personal site in three languages, built with AI-assisted coding for the Software Engineering course.",
+          "tags": [
+            "HTML",
+            "CSS",
+            "JavaScript"
+          ]
+        }
+      ],
+      "githubCta": "All my code on GitHub",
+      "achievementsHeading": "Achievements",
+      "achievements": [
+        "Graduated from school with a gold medal.",
+        "Named scholarship for good studies in 11th grade.",
+        "Prize places in piano competitions.",
+        "Participation in subject olympiads."
+      ]
+    },
+    "about": {
+      "title": "Life and plans",
+      "description": "Hobbies, music and future plans of Aman Ademi.",
+      "h1": "Life and plans",
+      "hobbiesHeading": "Hobbies",
+      "hobbies": [
+        {
+          "name": "Reading",
+          "desc": "I like to spend my free time with a good book."
+        },
+        {
+          "name": "Piano",
+          "desc": "I still play for myself, years after art school."
+        },
+        {
+          "name": "Music",
+          "desc": "I collect playlists for different moods.",
+          "link": "spotify",
+          "linkText": "My Spotify"
+        }
+      ],
+      "extraHeading": "Beyond classes",
+      "extra": [
+        "Children's Art School (2014–2022): piano, dombra and choreography.",
+        "Took part in piano competitions.",
+        "Track and field athletics."
+      ],
+      "plansHeading": "Plans",
+      "plans": [
+        "I want to become a data analyst.",
+        "At university I am building the base for it: statistics, databases, and data collection and preparation. Next I want to grow in data analysis and visualisation through practical projects.",
+        "After my bachelor's degree I would like to do a master's abroad, work in my field and travel a lot."
+      ]
+    },
+    "contact": {
+      "title": "Contact",
+      "description": "How to contact Aman Ademi, and the privacy statement of this website.",
+      "h1": "Contact",
+      "intro": "The best way to reach me is a message on LinkedIn.",
+      "links": [
+        {
+          "key": "linkedin",
+          "label": "LinkedIn",
+          "note": "Messages and professional profile"
+        },
+        {
+          "key": "github",
+          "label": "GitHub",
+          "note": "Code and projects"
+        },
+        {
+          "key": "spotify",
+          "label": "Spotify",
+          "note": "Music"
+        }
+      ],
+      "privacyHeading": "Privacy",
+      "privacy": [
+        "This site shows only information I chose to publish.",
+        "It has no forms, no cookies and no analytics, and it does not collect your personal data.",
+        "Your choice of language is saved only in your own browser.",
+        "The photo is my own. Please do not reuse it without my permission."
+      ]
+    }
+  }
+}
